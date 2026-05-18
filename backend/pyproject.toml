@@ -37,7 +37,7 @@ dependencies = [
     "python-multipart>=0.0.26",  # CVE-2026-40347: request smuggling via malformed multipart
     # Database (SQLite — works out of the box, no external DB needed)
     "sqlalchemy[asyncio]>=2.0.36,<2.1",
-    "aiosqlite>=0.20.0",
+    "aiosqlite>=0.22.1",
     "alembic>=1.14.0,<2",
     # Validation & serialization
     "pydantic>=2.10.0,<3",
