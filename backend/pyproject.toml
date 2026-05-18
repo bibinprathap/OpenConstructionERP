@@ -99,7 +99,7 @@ Changelog = "https://github.com/datadrivenconstruction/OpenConstructionERP/blob/
 # PostgreSQL + Redis + S3 for production deployments
 server = [
     "asyncpg>=0.30.0",
-    "psycopg2-binary>=2.9.10",
+    "psycopg2-binary>=2.9.12",
     "celery[redis]>=5.4.0",
     "boto3>=1.35.0",
 ]
